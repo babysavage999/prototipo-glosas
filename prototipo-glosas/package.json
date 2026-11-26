@@ -1,0 +1,15 @@
+{
+  "name": "prototipo-glosas",
+  "version": "1.0.0",
+  "description": "Prototype: prioritize clinical records with billing-objection (glosa) risk - Clinica Caribe Salud Integral (CUC, Arquitectura en la Nube, Corte 3)",
+  "type": "module",
+  "scripts": {
+    "dry": "node src/run.js",
+    "submit": "node src/run.js --submit"
+  },
+  "engines": { "node": ">=18" },
+  "dependencies": {
+    "llama3-tokenizer-js": "^1.2.0",
+    "tesseract.js": "^5.1.1"
+  }
+}
